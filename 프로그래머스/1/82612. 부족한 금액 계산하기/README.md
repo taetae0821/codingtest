@@ -1,14 +1,14 @@
 # [level 1] 부족한 금액 계산하기 - 82612 
 
-[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/82612?language=javascript) 
+[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/82612) 
 
 ### 성능 요약
 
-메모리: 44.3 MB, 시간: 0.13 ms
+메모리: 76.1 MB, 시간: 0.05 ms, 언어: Java
 
 ### 구분
 
-코딩테스트 연습 > 위클리 챌린지
+코딩테스트 연습 > 위클리 챌린지
 
 ### 채점결과
 
@@ -16,7 +16,7 @@
 
 ### 제출 일자
 
-2026년 07월 03일 08:26:49
+2026년 11월 30일 21:00:42
 
 ### 문제 설명
 
